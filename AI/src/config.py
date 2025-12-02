@@ -2,10 +2,10 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     UPLOAD_DIR: str = "temp"
-
-    LLM_API_KEY: str
-    LLM_BASE_URL: str
+    
+    GEMINI_API_KEY: str
     LLM_MODEL: str
+    EMBEDDING_MODEL: str
     
     model_config = SettingsConfigDict(
         env_file=".env",
